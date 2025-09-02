@@ -9,8 +9,8 @@ public class Publicacion {
  
     public void MostrarFicha(){
 
-        publicacion Libro = new Publicacion (Titulo:"1984", Autor:"George Orwell");
-        System.out.println("El titulo del libro es "+ Libro.titulo + "escrito pot:" + Libro.autor);
+        Publicacion Libro = new Publicacion ("1984", "George Orwell");
+        System.out.println("El titulo del libro es "+ Libro.Titulo + "escrito pot:" + Libro.autor);
     }
     
     }
